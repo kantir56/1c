@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d518857-4fe1-4555-8d81-c689a7fe9235">
+  <producedTypes>
+    <objectType typeId="cc8910d6-c944-4660-9eb9-b0802a5ae682" valueTypeId="c5905181-7c6c-417e-a083-213e6a42ab41"/>
+    <managerType typeId="b5768f0d-6ae4-47d2-833d-d1ab7b1471c3" valueTypeId="d6c9c181-9f02-4a03-a330-c2812f3070f3"/>
+  </producedTypes>
+  <name>Отчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>
