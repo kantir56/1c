@@ -48,6 +48,24 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="8e4083a1-b7b0-4cf1-9a05-d5fa11b64ed5">
+    <name>ИНН</name>
+    <synonym>
+      <key>ru</key>
+      <value>ИНН</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>12</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <tabularSections uuid="b379be4b-211e-4394-90c6-e0256f2c5aa3">
     <producedTypes>
       <objectType typeId="c2654e1c-635a-4bad-a2d7-cf256a365789" valueTypeId="be3b6bf2-02ea-4cb6-bb0f-0122367d296d"/>
