@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d1a9b5e7-9ff4-4726-b06f-4cd15ede7e3e">
+  <producedTypes>
+    <selectionType typeId="2b2aa467-d826-46cd-a4f4-394282796d69" valueTypeId="32815d2f-705f-4f25-ad74-2dfb2f4a378b"/>
+    <listType typeId="12fdf89b-ca3d-43d9-9000-8fde0b9fd165" valueTypeId="268b289d-d483-4a17-b7ec-2e3d3bd11271"/>
+    <managerType typeId="bb4d98f4-aa2b-43ab-a008-df7917754008" valueTypeId="a900bd99-145d-4340-b711-847f0482aa4d"/>
+    <recordSetType typeId="072ad684-1cc6-43c8-8d44-a9be8039890d" valueTypeId="fff27419-b281-41fa-a46e-41e55499b726"/>
+    <recordKeyType typeId="243dd4e9-e608-4683-97bf-bc4035dba76c" valueTypeId="03a53444-572a-41d7-8f16-419af2931d59"/>
+    <recordType typeId="ccabc1d1-e729-41a8-a24e-e0ba6aac5199" valueTypeId="2f0bac5e-d205-4697-8650-b0d6a9778101"/>
+  </producedTypes>
+  <name>НачисленияСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="42b1775a-4495-429f-ad04-4ef51e2be9a6">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="5c546795-789a-4473-92ce-2ae8b02de3ef">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="2a02af7b-f676-4fa4-baf5-3919f1934a42">
+    <name>ВидНачисления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид начисления</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыНачислений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

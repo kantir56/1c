@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e800d05-d337-4c02-92c9-09f4a6cb02d7">
+  <producedTypes>
+    <refType typeId="ec86b2ec-5cc3-44f7-9026-a8a493775e04" valueTypeId="1b95ae39-96a9-4f4c-af8f-16d10904710b"/>
+    <listType typeId="defe6e65-f266-45d5-a33f-29ddc281bc47" valueTypeId="a2013ca9-77e6-4ead-a0cb-d5b1a9921503"/>
+    <managerType typeId="152092f0-e6f3-4eb6-a996-aaa9ae28ebf7" valueTypeId="2312bbfe-db2d-43b3-a872-c7944f8568f1"/>
+  </producedTypes>
+  <name>ТипНалоговогоВычета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип налогового вычета</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="3f3ec41e-3471-4230-a15c-4ea262f33cc3">
+    <name>На1Ребенка</name>
+    <synonym>
+      <key>ru</key>
+      <value>На1 ребенка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3b714002-d9dd-444e-b10d-450c02964e6b">
+    <name>На2Ребенка</name>
+    <synonym>
+      <key>ru</key>
+      <value>На2 ребенка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0d9d9179-5635-423e-a655-7618f3e2870f">
+    <name>На3иПоследующих</name>
+    <synonym>
+      <key>ru</key>
+      <value>На 3 и последующих</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b1e99d29-2753-4e4d-b170-fbce81a92f64">
+    <name>РебёнокИнвалид</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ребёнок инвалид</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="913c9d4d-a2c2-4b9e-aeb2-71eb0eddbfac">
+    <name>Инвалидность1Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвалидность 1 группа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cb327900-ea9a-4bf9-b29a-b1bdb4435e30">
+    <name>Инвалидность2Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвалидность 2 группа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5a6e5bce-3656-4b5a-afb7-66e74e44e5f8">
+    <name>ГТО</name>
+    <synonym>
+      <key>ru</key>
+      <value>ГТО</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

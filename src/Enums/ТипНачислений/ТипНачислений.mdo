@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3cb6f48-c72e-401b-b6ad-1f5e7797880c">
+  <producedTypes>
+    <refType typeId="17101be3-d7a9-4131-a3c1-9ad32b7c9232" valueTypeId="e6286c6f-de79-45a9-a708-f12f730dfc3f"/>
+    <listType typeId="d7ee169e-0037-496b-8a53-d3722638d1d7" valueTypeId="3eb9056b-6b47-4c36-b4ad-1f264f9c1b40"/>
+    <managerType typeId="8e4e1e7f-d287-4490-abbc-10e9d000f43d" valueTypeId="90d74611-9cfe-4f73-b533-1aca7bc01157"/>
+  </producedTypes>
+  <name>ТипНачислений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип начислений</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="0d5eb6af-18a1-4af5-ac8e-bfd5ab872519">
+    <name>Доход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доход</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c60d657b-b868-44dc-83db-51e7a46d97b0">
+    <name>Удержание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удержание</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

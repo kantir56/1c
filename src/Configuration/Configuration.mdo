@@ -38,5 +38,17 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
-  <reports>Report.Отчет</reports>
+  <catalogs>Catalog.ВидыНачислений</catalogs>
+  <catalogs>Catalog.ДисциплинарныеВзыскания</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <documents>Document.НазначениеВзыскания</documents>
+  <documents>Document.НачислениеЗаработнойПлаты</documents>
+  <documents>Document.УчётВремени</documents>
+  <enums>Enum.ГруппаИнвалидности</enums>
+  <enums>Enum.Пол</enums>
+  <enums>Enum.ТипНалоговогоВычета</enums>
+  <enums>Enum.ТипНачислений</enums>
+  <accumulationRegisters>AccumulationRegister.Налоги</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.НачисленияСотрудников</accumulationRegisters>
 </mdclass:Configuration>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5d81df0a-4217-48b4-92ba-3ed5840377ec">
+  <producedTypes>
+    <selectionType typeId="e6ad6064-df45-4b71-bd9c-add1955d0745" valueTypeId="db8dfa7f-a398-4781-a386-3b32849d671b"/>
+    <listType typeId="12330fe7-126d-481c-bdf8-cd68c1131179" valueTypeId="1a1509a4-c2e7-49ee-86f4-3236d4b953af"/>
+    <managerType typeId="6b78740c-480d-4b4c-82d3-7ad2c44ebb31" valueTypeId="36acc2e4-701a-4970-beb3-c26029942b25"/>
+    <recordSetType typeId="1e1c454f-ddc9-416c-a5c7-e92bc64458ec" valueTypeId="e48b2973-4094-44e9-b960-e723c42863e4"/>
+    <recordKeyType typeId="09cfb228-1278-480d-b296-a19048e12ad0" valueTypeId="bf9c5362-bf08-4dab-8e86-306bc337f5bb"/>
+    <recordType typeId="580a926d-490e-4ab8-a9c0-921b6f73ca75" valueTypeId="99c243be-ce30-43b7-a4a2-4c98b722af1c"/>
+  </producedTypes>
+  <name>Налоги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Налоги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+</mdclass:AccumulationRegister>

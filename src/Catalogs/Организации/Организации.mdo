@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e1d4df8c-d661-4f61-8c21-ea1821d024fd">
+  <producedTypes>
+    <objectType typeId="60a72a24-e36d-42da-9cbd-94443924eb31" valueTypeId="10b5d923-fb6d-4868-bfa7-b918c38ccf97"/>
+    <refType typeId="120336f2-62e9-4ab5-a367-bfcd1f6be43d" valueTypeId="f074c5e4-c2ab-40e8-bac6-e96a3a14569a"/>
+    <selectionType typeId="4b612e2d-6393-4140-a745-d0b0206c367a" valueTypeId="b575b6d7-5c20-43da-bf08-cfb2029b7379"/>
+    <listType typeId="a3951e5c-8321-4f13-a837-41670821f9f6" valueTypeId="3c617d2b-7920-4dc2-92ee-1694a814f333"/>
+    <managerType typeId="fc24abfa-f5fc-4709-816f-d320e4cb2d8e" valueTypeId="562ed21a-d0db-46e0-a314-aad7dd923886"/>
+  </producedTypes>
+  <name>Организации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Организации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Организации.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Организации.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="9c47ef2b-1c2a-43b7-a0b9-18ca38f243cc">
+    <name>Название</name>
+    <synonym>
+      <key>ru</key>
+      <value>Название</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="b379be4b-211e-4394-90c6-e0256f2c5aa3">
+    <producedTypes>
+      <objectType typeId="c2654e1c-635a-4bad-a2d7-cf256a365789" valueTypeId="be3b6bf2-02ea-4cb6-bb0f-0122367d296d"/>
+      <rowType typeId="0093eac8-7446-4194-b44e-fa49f6811bcc" valueTypeId="16a09dc2-107d-4bf7-830b-4284e5ee2938"/>
+    </producedTypes>
+    <name>Информация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация</value>
+    </synonym>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Catalog>

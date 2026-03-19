@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c430970a-01cd-416a-aa95-aeb79fa73f44">
+  <producedTypes>
+    <refType typeId="93ab280d-2f2e-4b3b-8d8a-ac7ffe5151e5" valueTypeId="195d530f-158e-4741-b21c-e0bca3e34b62"/>
+    <listType typeId="dfc504be-66d3-4169-afb7-993888a2ddf7" valueTypeId="15017232-c700-4b98-b349-ae7e3e9029a5"/>
+    <managerType typeId="484448ca-1def-43bc-8ddb-faf580abead6" valueTypeId="c1090b99-e747-45c0-856e-96b2b6a3a490"/>
+  </producedTypes>
+  <name>ГруппаИнвалидности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Группа инвалидности</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="49db6588-4707-4a15-aef5-a683bfb382cb">
+    <name>Группа1</name>
+    <synonym>
+      <key>ru</key>
+      <value>1 Группа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="be9418bb-25c9-4eba-8686-5a99f7703c09">
+    <name>Группа2</name>
+    <synonym>
+      <key>ru</key>
+      <value>2 Группа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3cf53ca4-e735-49f5-ac38-6d0f2806d178">
+    <name>НеУчёт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не учёт</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

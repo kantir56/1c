@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba944751-1c00-4944-84c8-25eae2b49aed">
+  <producedTypes>
+    <objectType typeId="9e443b2e-7d71-4a90-88df-6e3fb03d1140" valueTypeId="3af06a05-05ab-4d8c-ad74-7711d310e461"/>
+    <refType typeId="95adc80c-9109-4ed0-8add-babd8e0b7db4" valueTypeId="c32f4da0-4d9c-4139-b6d4-e27da0890be7"/>
+    <selectionType typeId="74d8b86b-d211-426e-95e6-d8a9859a84de" valueTypeId="39b7fbea-ff4c-4145-9405-c3a7564be930"/>
+    <listType typeId="f4fbb1d6-317a-4f60-9f8b-57932cecd49e" valueTypeId="46725f20-1130-44ef-8897-d203f3e11fc8"/>
+    <managerType typeId="94ad1132-5a01-4f59-bd5a-a1abc5fc1795" valueTypeId="2c66ef74-66a0-4582-b70e-eb7517115c22"/>
+  </producedTypes>
+  <name>ДисциплинарныеВзыскания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дисциплинарные взыскания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ДисциплинарныеВзыскания.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ДисциплинарныеВзыскания.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="e043d103-79ce-43d3-b10a-19db8dc18ba8">
+    <name>ПроцентСниженияПремии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент снижения премии</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c6c24b6b-9850-4595-941b-4c23fdefbdf3">
+    <name>СуммаВычета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма вычета</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="45047179-e008-4859-869b-bb657d4f6f42">
+    <name>МаксимумВГод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимум в год</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2fdc78eb-8a82-4e68-bbb3-1a6f52c1b264">
+    <name>ПрименяетсяЕжемесячно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Применяется ежемесячно</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="36334797-2a49-4127-aad9-6da7233c3a5a">
+    <name>ОграничениеДохода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ограничение дохода</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
